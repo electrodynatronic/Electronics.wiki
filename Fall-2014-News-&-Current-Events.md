@@ -1,0 +1,1 @@
+* [Microsoft fixes '19-year-old' bug with emergency patch](http://www.bbc.com/news/technology-30019976)
