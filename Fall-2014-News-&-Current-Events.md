@@ -1,2 +1,4 @@
 * [Microsoft fixes '19-year-old' bug with emergency patch](http://www.bbc.com/news/technology-30019976)
 * [Lighter, Cheaper Radio Wave Device Could Transform Telecommunications](http://www.utexas.edu/news/2014/11/10/radio-wave-device-alu/)
+* [U.S. to Build Two Flagship Supercomputers for National Labs](http://nvidianews.nvidia.com/News/U-S-to-Build-Two-Flagship-Supercomputers-for-National-Labs-c0d.aspx)
+* 
