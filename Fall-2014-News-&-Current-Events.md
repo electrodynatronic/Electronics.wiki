@@ -2,4 +2,5 @@
 * [Lighter, Cheaper Radio Wave Device Could Transform Telecommunications](http://www.utexas.edu/news/2014/11/10/radio-wave-device-alu/)
 * [U.S. to Build Two Flagship Supercomputers for National Labs](http://nvidianews.nvidia.com/News/U-S-to-Build-Two-Flagship-Supercomputers-for-National-Labs-c0d.aspx)
 * Nov.15, 2014 http://www.3ders.org/articles/20141115-jonty-hurwitz-3d-printed-nano-sculptures-at-the-same-scale-as-a-human-sperm.html
+* http://www.defenseone.com/technology/2014/11/robot-military-supply-helicopter-could-soon-be-fighting-wildfires/99413/
 * 
