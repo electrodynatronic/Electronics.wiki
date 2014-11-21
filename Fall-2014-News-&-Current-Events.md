@@ -4,4 +4,9 @@
 * Nov.15, 2014 - http://www.3ders.org/articles/20141115-jonty-hurwitz-3d-printed-nano-sculptures-at-the-same-scale-as-a-human-sperm.html
 * November 18, 2014 - http://www.defenseone.com/technology/2014/11/robot-military-supply-helicopter-could-soon-be-fighting-wildfires/99413/
 * 20 Nov 2014 - http://spectrum.ieee.org/telecom/internet/lifi-gets-ready-to-compete-with-wifi
-* 
+* 21 Nov 2014 - [Aereo files for Chapter 11 bankruptcy](http://blog.aereo.com/2014/11/next-chapter/)
+*
+
+
+***
+Please report broken links, or search for them at https://www.archive.org
