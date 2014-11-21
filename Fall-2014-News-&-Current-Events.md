@@ -5,7 +5,7 @@
 * November 18, 2014 - http://www.defenseone.com/technology/2014/11/robot-military-supply-helicopter-could-soon-be-fighting-wildfires/99413/
 * 20 Nov 2014 - http://spectrum.ieee.org/telecom/internet/lifi-gets-ready-to-compete-with-wifi
 * 21 Nov 2014 - [Aereo files for Chapter 11 bankruptcy](http://blog.aereo.com/2014/11/next-chapter/)
-*
+* 
 
 
 ***
