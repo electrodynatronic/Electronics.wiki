@@ -10,7 +10,6 @@ Note that git and github are not the same thing. Git is a document/source code t
   * [Installation instructions from Git](http://git-scm.com/book/en/v2/Getting-Started-Installing-Git#Installing-on-Mac)
 * See also:
   * http://git-scm.com/book/en/v2/Getting-Started-Installing-Git
-  * 
 ### Usage
 * Clone the Electronics repository. Cloning the projects to your local machine allows you to work on projects offline, and synchronize them in a batch operation. This may or may not be your preferred way to complete certain tasks. Simple edits may be accomplished more conveniently by using the web browser interface.
   * `git clone https://github.com/electrodynatronic/Electronics.git`
