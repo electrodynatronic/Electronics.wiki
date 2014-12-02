@@ -17,6 +17,11 @@ Note that git and github are not the same thing. Git is a document/source code t
 * Update your working copy. For projects which you have previously cloned, be sure to `git pull` periodically to ensure that you're using the most up-to-date version of the project.
   * `git pull`
 * To update the project from your local copy:
+   1. Add any new or renamed files
+   1. Remove any files, if needed.
+   1. commit your changes (to your local copy)
+   1. push your changes to the master copy (on github).
+
   * To add a file or files: `git add .` *note: This command will index any new files and staging modified files from your working tree to be committed. But it will ignore whatever you have removed files from your working tree.*
   * To add and delete files `git add -A` *note: This command will add any new files,modified content, and removed files from your working tree.*
  * To commit your changes to a file or files: `git commit` from your local project directory. You may have to configure some things the first time you do this.
