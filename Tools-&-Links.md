@@ -13,7 +13,5 @@
 * How to use an:
  * DMM
  * Oscilloscope
-  * Analog
-  * Digital
-  
- * 
+   * Analog
+   * Digital
