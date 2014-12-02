@@ -1,4 +1,5 @@
 * [Graphviz](http://graphviz.org/)
+ * http://jbrazile.blogspot.com/2012/04/postscript-flowchart-symbols-for.html#more
 * LtSpice
 * Arduino 
 * Fritzing
