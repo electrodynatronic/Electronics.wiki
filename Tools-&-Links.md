@@ -11,7 +11,7 @@
 
 ### Internal 
 * How to use an:
- * DMM
- * Oscilloscope
-   * Analog
-   * Digital
+  * DMM
+  * Oscilloscope
+    * Analog
+    * Digital
