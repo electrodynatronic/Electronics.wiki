@@ -2,15 +2,8 @@ Note that git and github are not the same thing. Git is a document/source code t
 
 
 
-To update the project from your local copy:
 
-* To add a file or files: `git add .`
-* 
-* To commit your changes to a file or files: `git commit` from your local project directory. You may have to configure some things the first time you do this.
-* To update the github repo that you cloned from, so that your changes are reflected: `git push`
-
-
-More to be added. -CN### Installation
+### Installation
 * Linux
   * `sudo apt-get install git`
 * Windows
@@ -23,3 +16,9 @@ More to be added. -CN### Installation
   * `git clone https://github.com/electrodynatronic/Electronics.git`
 * Update your working copy. For projects which you have previously cloned, be sure to `git pull` periodically to ensure that you're using the most up-to-date version of the project.
   * `git pull`
+* To update the project from your local copy:
+  * To add a file or files: `git add .` *note: This command will index any new files and staging modified files from your working tree to be committed. But it will ignore whatever you have removed files from your working tree.*
+  * To add and delete files `git add -A` *note: This command will add any new files,modified content, and removed files from your working tree.*
+ * To commit your changes to a file or files: `git commit` from your local project directory. You may have to configure some things the first time you do this.
+* To update the github repo that you cloned from, so that your changes are reflected: `git push`
+
