@@ -16,6 +16,8 @@
 * [Ars](http://arstechnica.com/)
 * [Tech Crunch](http://techcrunch.com/)
 * [MIT Tech Review](http://www.technologyreview.com)
+* [IEEE Spectrum](http://spectrum.ieee.org/)
+* []()
 
 ### Subreddits
 * /r/AmateurRadio
