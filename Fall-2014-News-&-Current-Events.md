@@ -3,6 +3,7 @@
 * 12 November 2014 - [Microsoft fixes '19-year-old' bug with emergency patch](http://www.bbc.com/news/technology-30019976)
 * Friday, November 14, 2014 - [U.S. to Build Two Flagship Supercomputers for National Labs](http://nvidianews.nvidia.com/News/U-S-to-Build-Two-Flagship-Supercomputers-for-National-Labs-c0d.aspx)
 * Nov.15, 2014 - http://www.3ders.org/articles/20141115-jonty-hurwitz-3d-printed-nano-sculptures-at-the-same-scale-as-a-human-sperm.html
+* November 14, 2014 - http://www.technologyreview.com/news/532311/a-battery-to-prop-up-renewable-power-hits-the-market/
 * November 18, 2014 - http://www.defenseone.com/technology/2014/11/robot-military-supply-helicopter-could-soon-be-fighting-wildfires/99413/
 * 20 Nov 2014 - http://spectrum.ieee.org/telecom/internet/lifi-gets-ready-to-compete-with-wifi
 * 21 Nov 2014 - [Aereo files for Chapter 11 bankruptcy](http://blog.aereo.com/2014/11/next-chapter/)
@@ -14,6 +15,7 @@
 * [The Register](http://www.theregister.co.uk/)
 * [Ars](http://arstechnica.com/)
 * [Tech Crunch](http://techcrunch.com/)
+* [MIT Tech Review](http://www.technologyreview.com)
 
 ### Subreddits
 * /r/AmateurRadio
