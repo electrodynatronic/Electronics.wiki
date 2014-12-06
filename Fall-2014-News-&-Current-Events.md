@@ -27,6 +27,7 @@
 * /r/FarmTech
 * /r/Futurology
 * /r/HVAC
+* /r/HomeAutomation
 * /r/LockPicking
 * /r/Philosophy
 * /r/PLC
