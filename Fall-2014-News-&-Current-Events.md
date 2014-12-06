@@ -7,6 +7,7 @@
 * 20 Nov 2014 - http://spectrum.ieee.org/telecom/internet/lifi-gets-ready-to-compete-with-wifi
 * 21 Nov 2014 - [Aereo files for Chapter 11 bankruptcy](http://blog.aereo.com/2014/11/next-chapter/)
 * 21 Nov 2014 - http://spectrum.ieee.org/semiconductors/memory/sixstate-memristor-opens-door-to-weird-computing
+* DEC. 5, 2014 - http://www.nytimes.com/2014/12/06/science/nasa-orion-spacecraft-lifts-off-into-orbit.html?ref=science&_r=1
 
 ### News Sites & Aggregators
 * [Hacker News](https://news.ycombinator.com)
