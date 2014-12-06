@@ -9,7 +9,10 @@
 * 21 Nov 2014 - http://spectrum.ieee.org/semiconductors/memory/sixstate-memristor-opens-door-to-weird-computing
 
 ### News Sites & Aggregators
-* https://news.ycombinator.com
+* [Hacker News](https://news.ycombinator.com)
+* [The Register](http://www.theregister.co.uk/)
+* [Ars](http://arstechnica.com/)
+* [Tech Crunch](http://techcrunch.com/)
 
 ### Subreddits
 * /r/AmateurRadio
