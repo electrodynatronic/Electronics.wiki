@@ -1,3 +1,4 @@
+### News Links
 * Nov. 10, 2014- [Lighter, Cheaper Radio Wave Device Could Transform Telecommunications](http://www.utexas.edu/news/2014/11/10/radio-wave-device-alu/)
 * 12 November 2014 - [Microsoft fixes '19-year-old' bug with emergency patch](http://www.bbc.com/news/technology-30019976)
 * Friday, November 14, 2014 - [U.S. to Build Two Flagship Supercomputers for National Labs](http://nvidianews.nvidia.com/News/U-S-to-Build-Two-Flagship-Supercomputers-for-National-Labs-c0d.aspx)
@@ -6,6 +7,33 @@
 * 20 Nov 2014 - http://spectrum.ieee.org/telecom/internet/lifi-gets-ready-to-compete-with-wifi
 * 21 Nov 2014 - [Aereo files for Chapter 11 bankruptcy](http://blog.aereo.com/2014/11/next-chapter/)
 * 21 Nov 2014 - http://spectrum.ieee.org/semiconductors/memory/sixstate-memristor-opens-door-to-weird-computing
+
+### News Sites & Aggregators
+* https://news.ycombinator.com
+
+### Subreddits
+* /r/AmateurRadio
+* /r/Arduino
+* /r/AskElectronics
+* /r/Automate
+* /r/DataIsBeautiful
+* /r/DIYaudio
+* /r/electronics
+* /r/ElectronicsSalvage
+* /r/ElectricVehicles
+* /r/FarmTech
+* /r/Futurology
+* /r/HVAC
+* /r/LockPicking
+* /r/Philosophy
+* /r/PLC
+* /r/Raspberry_Pi
+* /r/Science
+* /r/SelfDrivingCars
+* /r/TeslaMotors
+* /r/TheAmpHour
+* /r/TxRxLabs
+
 
 
 ***
