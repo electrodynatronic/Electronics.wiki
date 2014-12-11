@@ -9,6 +9,8 @@
 * 21 Nov 2014 - [Aereo files for Chapter 11 bankruptcy](http://blog.aereo.com/2014/11/next-chapter/)
 * 21 Nov 2014 - http://spectrum.ieee.org/semiconductors/memory/sixstate-memristor-opens-door-to-weird-computing
 * DEC. 5, 2014 - http://www.nytimes.com/2014/12/06/science/nasa-orion-spacecraft-lifts-off-into-orbit.html?ref=science&_r=1
+* 10 Dec. 2014 - [Bloomberg - Mysterious ’08 Turkey Pipeline Blast Opened New Cyberwar Era](http://www.bloomberg.com/news/2014-12-10/mysterious-08-turkey-pipeline-blast-opened-new-cyberwar.html)
+
 
 ### News Sites & Aggregators
 * [Hacker News](https://news.ycombinator.com)
@@ -18,7 +20,6 @@
 * [MIT Tech Review](http://www.technologyreview.com)
 * [IEEE Spectrum](http://spectrum.ieee.org/)
 * []()
-
 ### Subreddits
 * /r/AmateurRadio
 * /r/Arduino
