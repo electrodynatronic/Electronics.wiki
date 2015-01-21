@@ -10,6 +10,9 @@
  * Installation notes
 * etc.
 
+### Links
+* Grammar style and prose help. http://www.hemingwayapp.com
+
 ### Internal 
 * How to use an:
   * DMM
