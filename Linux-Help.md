@@ -10,6 +10,7 @@
 * http://www.unixguide.net/linux/linuxshortcuts.shtml
 * http://files.fosswire.com/2007/08/fwunixref.pdf
 * http://fosswire.com/post/2007/08/unixlinux-command-cheat-sheet/
+* http://explainshell.com/explain?cmd=ls+-lstrca
 
 ### sed
 
