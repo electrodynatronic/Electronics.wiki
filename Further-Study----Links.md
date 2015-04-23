@@ -4,7 +4,12 @@
 
 ### Programming
 
-* A blog with some good posts about x86_64 assembly programming. http://0xax.blogspot.com/search/label/asm
+* A blog with some good posts about x86_64 assembly programming. 
+ * http://0xax.blogspot.com/search/label/asm
+* Linux Kernel Initialization
+ * Part I
+ * Part II
+ * Part III https://github.com/0xAX/linux-insides/blob/master/Initialization/linux-initialization-3.md
 
 ### Digital
 
