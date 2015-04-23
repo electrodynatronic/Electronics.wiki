@@ -1,6 +1,7 @@
 ## Links
 
 * [How to Read a Technical Paper - Jason Eisner (2009)](http://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html)
+* [Gerald Sussman's reading list (compiled by Robert McIntyre)](http://aurellem.org/thoughts/html/sussman-reading-list.html)
 
 ### Programming
 
