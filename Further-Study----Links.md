@@ -1,6 +1,6 @@
 ## Links
 
-
+* [How to Read a Technical Paper - Jason Eisner (2009)](http://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html)
 
 ### Programming
 
