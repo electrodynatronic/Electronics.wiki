@@ -7,6 +7,7 @@
 
 * A blog with some good posts about x86_64 assembly programming. http://0xax.blogspot.com/search/label/asm
 * [Linux Kernel Initialization]( https://github.com/0xAX/linux-insides/tree/master/Initialization)
+* [Peteris Krumins' blog about programming...](http://www.catonmat.net/blog/top-100-books-part-one/)
 
 ### Digital
 
